@@ -14,14 +14,14 @@ This repository holds small, working examples for the hosted **Elite Agentic Sol
 
 | Tool | What it does |
 |---|---|
-| `eas_audit_readiness` | Takes 20 answers, each 0 (no), 1 (partly) or 2 (yes), in the order of the questions action. Returns points, the percentage score and the questions that were not |
-| `eas_audit_questions` | Returns the questions in the order the readiness action expects answers. Pricing: {"unit": "call", "price_usd": 0, "free_quota": "200 per day per IP", "note": " |
-| `eas_about` | What Elite Agentic Solutions does and what is free Pricing: {"unit": "call", "price_usd": 0, "free_quota": "200 per day per IP", "note": "Keyed volume pricing i |
-| `eas_pricing` | Where prices live and what costs nothing Pricing: {"unit": "call", "price_usd": 0, "free_quota": "200 per day per IP", "note": "Keyed volume pricing is publishe |
+| `eas_audit_readiness` | Takes 20 answers, each 0 (no), 1 (partly) or 2 (yes), in the order of the questions action. |
+| `eas_audit_questions` | Returns the questions in the order the readiness action expects answers. |
+| `eas_about` | What Elite Agentic Solutions does and what is free. |
+| `eas_pricing` | Where prices live and what costs nothing. |
 | `usage_get` | Usage for the calling key (last 30 days) |
 | `get_company_info` | What this company sells, who it is for, and every agent/API entry point. No account needed. |
 | `list_pricing` | Current plans and prices in USD: plan, interval, amount_usd, currency, what_you_get. No account needed. |
-| `get_checkout_link` | Checkout URL for a plan. With no arguments: the main paid plan. Where the site supports it the URL is a Stripe-hosted Checkout session (created unpaid; a human  |
+| `get_checkout_link` | Checkout URL for a plan. With no arguments: the main paid plan. |
 | `search_site` | Find pages on this site by keyword; returns url, title and summary. |
 
 ## Try it
